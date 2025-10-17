@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Makkah Restaurant - Menu</title>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f8f8f8;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #b8860b;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Menu Section */
+.menu {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.menu h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #b8860b;
+  font-size: 2rem;
+}
+
+.menu-category {
+  margin-bottom: 40px;
+}
+
+.menu-category h3 {
+  font-size: 1.5rem;
+  color: #444;
+  margin-bottom: 15px;
+  border-left: 5px solid #b8860b;
+  padding-left: 10px;
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background: #b8860b;
+  color: white;
+}
+
+tr:hover {
+  background: #f2f2f2;
+}
+
+/* Footer */
+footer {
+  background: #b8860b;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  th, td {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <!-- Header Section -->
+  <header>
+    <h1>Makkah Restaurant</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Menu Section -->
+  <section class="menu">
+    <h2>Our Menu</h2>
+
+    <div class="menu-category">
+      <h3>Biryani</h3>
+      <table>
+        <tr>
+          <th>Item</th>
+          <th>Price</th>
+        </tr>
+        <tr>
+          <td>Chicken Biryani</td>
+          <td>Rs. 350</td>
+        </tr>
+        <tr>
+          <td>Beef Biryani</td>
+          <td>Rs. 400</td>
+        </tr>
+        <tr>
+          <td>Special Biryani</td>
+          <td>Rs. 500</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="menu-category">
+      <h3>Haleem</h3>
+      <table>
+        <tr>
+          <th>Item</th>
+          <th>Price</th>
+        </tr>
+        <tr>
+          <td>Special Haleem</td>
+          <td>Rs. 300</td>
+        </tr>
+        <tr>
+          <td>Beef Haleem</td>
+          <td>Rs. 350</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="menu-category">
+      <h3>Burgers & Rolls</h3>
+      <table>
+        <tr>
+          <th>Item</th>
+          <th>Price</th>
+        </tr>
+        <tr>
+          <td>Zinger Burger</td>
+          <td>Rs. 450</td>
+        </tr>
+        <tr>
+          <td>Chicken Roll</td>
+          <td>Rs. 200</td>
+        </tr>
+        <tr>
+          <td>Beef Roll</td>
+          <td>Rs. 250</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="menu-category">
+      <h3>Shawarma & Sandwich</h3>
+      <table>
+        <tr>
+          <th>Item</th>
+          <th>Price</th>
+        </tr>
+        <tr>
+          <td>Chicken Shawarma</td>
+          <td>Rs. 250</td>
+        </tr>
+        <tr>
+          <td>Beef Shawarma</td>
+          <td>Rs. 300</td>
+        </tr>
+        <tr>
+          <td>Club Sandwich</td>
+          <td>Rs. 300</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="menu-category">
+      <h3>Deals</h3>
+      <table>
+        <tr>
+          <th>Deal</th>
+          <th>Price</th>
+        </tr>
+        <tr>
+          <td>1 Biryani + Cold Drink</td>
+          <td>Rs. 400</td>
+        </tr>
+        <tr>
+          <td>Zinger + Fries + Drink</td>
+          <td>Rs. 550</td>
+        </tr>
+        <tr>
+          <td>2 Rolls + 2 Drinks</td>
+          <td>Rs. 450</td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <p>© 2025 Makkah Restaurant | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
+
